@@ -1,0 +1,6 @@
+{
+  "name": "DSE Economics Quota Revision Guide",
+  "description": "Interactive revision and concept-cleaning hub for the HKDSE Economics topic of Quota. Covers effective vs ineffective quotas, impact of demand elasticity on total revenue, surplus changes, and deadweight loss under different elasticities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
